@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(45deg,black,rgb(41, 41, 121) );
+
+}
+.calculator{
+    border: 2px solid
+    rgb(41, 65, 129);
+    background: transparent;
+    border-radius: 16px;
+    
+    
+    
+    box-shadow: 0px 0px 10px rgba(113, 115, 119, 2.5);
+    padding: 16px;
+    
+}
+input{
+    width: 260px;
+    border: none;
+    padding: 24px;
+    background: transparent;
+    box-shadow: 0px 3px 15px rgba(84,84, 84,0.1);
+    font-size: 40px;
+    text-align: right;
+    cursor: pointer;
+
+}
+input::placeholder{
+    color: rgba(85, 109, 131, 0.893);
+}
+button{
+    border: none;
+   width: 60px; 
+   height: 60px;
+   margin: 6px;
+   border-radius: 50px;
+   background: transparent;
+   color: beige;
+   font-size: 30px;
+   box-shadow: -8px -8px 15px rgba(77, 74, 74, 0.352);
+   cursor: pointer;
+}
